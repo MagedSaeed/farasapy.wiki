@@ -1,0 +1,1 @@
+Due to liscence limitations, we are deleting binaries from the repository and directly downloading them from the qcri website. Please update to the latest pypi version.
